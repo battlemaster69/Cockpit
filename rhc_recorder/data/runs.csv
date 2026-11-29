@@ -1380,3 +1380,4 @@ run_utc,kind,duration_s,calls_geckoterminal,calls_dexscreener,calls_rpc,new_pool
 2026-11-29T18:37:21Z,snapshot,87,7,37,0,70,63,703,0,0,1795982104,,
 2026-11-29T19:37:23Z,discover,28,3,8,0,50,48,706,0,0,,,
 2026-11-29T20:37:23Z,discover,40,4,8,0,76,66,712,0,0,,,
+2026-11-29T21:37:21Z,discover,38,4,4,0,62,50,720,0,0,,,
