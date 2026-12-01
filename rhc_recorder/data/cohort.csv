@@ -229,3 +229,5 @@ token_address,symbol,cohort,assigned_utc,age_days_at_assign,price_at_assign,liqu
 0xd3675170b3c1517c97c6cea21d82bff524181d9a,GTI,control,2026-11-21T18:37:21Z,5.51,0.0001279,12345,0x88de4991146ecf15e4ca2cf44dce3b9f5c0f1e18,recorder,
 0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373,ANT,passer,2026-11-21T18:37:21Z,2.18,89.46,889221,,recorder,
 0x0f15c0f9ddafe6546c58d1a42e2611f851e5a432,MGKD,control,2026-11-21T18:37:21Z,3.89,1692.99,511242,0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373,recorder,
+0xc599ed12ce5cb9cbe54c03557da5df22bbff1873,MoonBoy,passer,2026-12-01T02:37:29Z,2.4,0.01045,263788,,recorder,
+0xaecf9909e55f5e98b84a9a737db0238b87393e1a,HYL,control,2026-12-01T02:37:29Z,5.11,1.737e-05,10018,0xc599ed12ce5cb9cbe54c03557da5df22bbff1873,recorder,
