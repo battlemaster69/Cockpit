@@ -1475,3 +1475,4 @@ run_utc,kind,duration_s,calls_geckoterminal,calls_dexscreener,calls_rpc,new_pool
 2026-12-03T14:37:27Z,snapshot,163,13,44,0,194,185,745,0,0,1796313310,discovery gap: pools launched 2026-12-03T13:33:54Z to 2026-12-03T13:40:03Z were past the page limit,
 2026-12-03T15:37:32Z,discover,66,6,12,0,105,90,769,0,0,,,
 2026-12-03T16:37:36Z,discover,46,4,12,0,63,61,789,0,0,,,
+2026-12-03T17:37:25Z,discover,38,4,4,0,68,62,803,0,0,,,
