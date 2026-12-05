@@ -73,3 +73,10 @@ token_address,symbol,name,pair_address,dex,pool_created_utc,first_seen_utc,found
 0xca3a5615d0fa4f81c2489feecfdb87122c7ae0eb,SpaceX,SpaceX,0xf641a425b0639738c29adfe661f55f001c9f2330,pons-v2,2026-12-05T00:40:16Z,2026-12-05T01:37:23Z,new_pools,0.0,False
 0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f,HMM,Thinking Cat,0x2b0d0183d017c58b924401ca8ac362f6e01f0e9e,uniswap-v4-robinhood,2026-07-19T07:54:03Z,2026-12-05T01:37:23Z,new_pools,141439.0,False
 0x5e8514aa9fdd58d33138ddee56ab9a7074ed0087,P=NIS,p=nis,0xffd2ebcbd99fab6a3167e365d887d601fa7d1a5a2c9d81c3c7a04267746eef58,uniswap-v4-robinhood,2026-12-05T00:36:54Z,2026-12-05T01:37:23Z,new_pools,0.0,False
+0xb39defb7b44d49a48768ee1eca2cd01b208cdf16,Grokbot,Grokbot,0x31e7490e2447dffeaaea19307d03e1b82f2d580f,uniswap-v2-robinhood,2026-12-05T01:58:06Z,2026-12-05T02:02:35Z,new_pools,83346.9,True
+0x44ab86b6620f1c3576fc224c9eeeca114b8c7458,KORE,KORE,0x4c8606c4730a8dedb69791145de796240fd77d7996a5eb30df50a5c462e185cb,uniswap-v4-robinhood,2026-12-05T01:53:33Z,2026-12-05T02:02:35Z,new_pools,836.95,False
+0x6616c714232e88cc170abe5a6f6d0b7d6c8f788d,PANIC,Global Crypto Fear,0xf117cff2dacac16243a4c63c298308568b158e0eb335b228e86423bfe773ebd3,uniswap-v4-robinhood,2026-12-05T01:45:40Z,2026-12-05T02:02:35Z,new_pools,36124.2,True
+0x74032280bad18f83a982474100e439642950a2f3,P=NIS,p=nis,0xafa71e3846d74064283e6bddf49b6330755c8eb1655d066ce5d376cf6ddeb98c,uniswap-v4-robinhood,2026-12-05T01:45:31Z,2026-12-05T02:02:35Z,new_pools,73197.0,True
+0xe3bf702f9b9419cb06216e182d7926e662aa0087,e/acc,multi-aubatrate acceleration,0xac75d56c60498da0a22da977bd19dabcf8cf6850a517e3922ef0db4c6b8418d0,uniswap-v4-robinhood,2026-12-05T01:45:06Z,2026-12-05T02:02:35Z,new_pools,0.0,False
+0xb28f1bb6308fdc8781723ebc4697d125cb365e02,DIVS,Divsy,0x0414f61bc814aa6f5e515cde11e931c0491ea8b5,pons-v2,2026-12-05T01:43:49Z,2026-12-05T02:02:35Z,new_pools,0.0,False
+0x25db3541fcb9c41b1ca05b665a260d9d094b4b9c,BEBIR,Justin Bebir,0x30e441bfc6192e2c3a712cf831408084dbe3faea4691b2aa6810fca87bdf3690,uniswap-v4-robinhood,2026-09-28T21:47:14Z,2026-12-05T02:02:35Z,new_pools,10131.6,False
