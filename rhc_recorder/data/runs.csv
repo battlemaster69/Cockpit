@@ -1745,3 +1745,4 @@ run_utc,kind,duration_s,calls_geckoterminal,calls_dexscreener,calls_rpc,new_pool
 2026-12-14T12:37:22Z,discover,65,6,11,0,102,99,335,0,0,,,
 2026-12-14T13:37:24Z,discover,142,11,8,0,176,173,349,0,0,,discovery gap: pools launched 2026-12-14T12:36:14Z to 2026-12-14T12:45:25Z were past the page limit,
 2026-12-14T14:37:32Z,snapshot,218,11,28,0,134,127,309,0,0,1797263715,geckoterminal: HTTP 429 x3 in a row; discovery gap: pools launched 2026-12-14T13:34:48Z to 2026-12-14T13:58:06Z were past the page limit,geckoterminal new_pools: stopped (geckoterminal: HTTP 429 x3 in a row) | geckoterminal top pools: stopped (geckoterminal: HTTP 429 x3 in a row) | geckoterminal candles: stopped (geckoterminal: HTTP 429 x3 in a row)
+2026-12-14T15:37:23Z,discover,91,8,14,0,134,127,327,0,0,,,
