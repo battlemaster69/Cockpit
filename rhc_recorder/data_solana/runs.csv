@@ -275,3 +275,4 @@ run_utc,kind,duration_s,calls_geckoterminal,calls_dexscreener,calls_rpc,new_pool
 2026-12-19T01:43:55Z,discover,110,10,4,0,120,111,43,0,0,,sample: launches 2026-12-19T01:39:37Z to 2026-12-19T01:43:16Z,
 2026-12-19T06:59:47Z,snapshot,145,13,4,0,116,133,39,0,0,1797663688,sample: launches 2026-12-19T06:54:49Z to 2026-12-19T06:58:58Z,
 2026-12-19T13:01:34Z,snapshot,157,14,5,0,140,163,45,0,0,1797685395,sample: launches 2026-12-19T12:56:40Z to 2026-12-19T13:01:00Z,
+2026-12-19T17:31:20Z,snapshot,156,14,4,0,109,135,38,0,0,1797701581,sample: launches 2026-12-19T17:26:57Z to 2026-12-19T17:30:30Z,
