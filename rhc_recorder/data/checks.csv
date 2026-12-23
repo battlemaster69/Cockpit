@@ -267,3 +267,5 @@ token_address,checked_utc,src_verified,has_mint,has_owner,can_pause,can_blacklis
 0x54b23b781d0921168b508cd24528788819255da6,2026-12-20T22:17:00Z,,False,False,False,False,False,False,168,28.85,pons-v3,3,True,
 0x8b8daa9d27741528f567221ed724abb963d9ab26,2026-12-22T02:37:28Z,,False,False,False,False,False,False,109,25.66,uniswap-v4-robinhood,1,False,
 0x9e3ba76747e3123ace5493f7a33380fbae1da118,2026-12-22T02:37:28Z,,False,False,False,False,False,False,20,34.15,uniswap-v4-robinhood,0,False,
+0xf695599fbeeb00d9baaeb0c3a71866749716488f,2026-12-23T02:37:27Z,,False,False,False,False,False,False,3283,4.14,uniswap-v4-robinhood,3,True,
+0x9bed33e27266308f6af4cf910dd8faf28b361e18,2026-12-23T02:37:27Z,,False,True,False,False,False,False,69,7.55,long-xyz,2,False,
