@@ -1,0 +1,105 @@
+token_address,symbol,name,pair_address,dex,pool_created_utc,first_seen_utc,found_by,liquidity_at_discovery,tracked
+2Vctz77XriQHfBzMA4HpuJaHa7agTtHCg3gqf2yfyhSW,SYRUP,Syrup,HVkQaC7qDbbdQF2DN1P4b394DgukSss8YHs2UMSWWwS7,pumpswap,2026-12-23T02:55:29Z,2026-12-23T02:57:32Z,new_pools,10102.0,True
+9Y5mzL9EVuazydjtFfnz5q58rDimvMUeGEGbtERScRoA,FEED,cant afford food,DMfdfmhGkgpLQS8dWAxXC71WquZCEm67bGjMt6jaUQug,pumpswap,2026-12-23T02:55:19Z,2026-12-23T02:57:32Z,new_pools,0.0,False
+GWSCRpcvkpWYSWsaK6g9LVkYnuTs8bVRVBik1KvCFsax,SYRUP,Syrup,AeZqghUxbyNRMKPXDHszP1JUZtmv95fZrdeKPq1LkpqS,meteora-damm-v2,2026-12-23T02:46:56Z,2026-12-23T02:57:32Z,new_pools,0.0,False
+G6TTSWupsGFkA32Au5R5qdi5E1uDX5ugCwFgWWRy45Ao,monke,monke,8UFruC4mHS4zShe563tXJn45xqLRCTU8zxh791AC69RQ,meteora-damm-v2,2026-12-23T02:55:10Z,2026-12-23T02:57:32Z,new_pools,40740.1,True
+2WjwY6CNP2Cn7v2YdAB5yQXn5TyZZr5QEyd47AMjkth2,GRUG,Grug,C5fH1iVHNTzehHwM3MNnes1y72H5RryRYiY6n6xGLDMt,pumpswap,2026-12-23T02:55:05Z,2026-12-23T02:57:32Z,new_pools,0.0,False
+9gsUergsmFTQdKpwsNSJdMcSmpMVgagFsQfh7it8MGmn,Chadmas,Chadmas,FPS57Yq7VRxWxa2zSFLPDcGffvhgHFKfFdYcSWhg3Ws6,pumpswap,2026-12-23T02:53:50Z,2026-12-23T02:57:32Z,new_pools,29331.5,True
+EeeGEC3CJtCQkmE3u1tWmXKHq3xsiHfkha2WH8gGpump,LaZiger,,,pump-fun,2026-12-23T02:56:15Z,2026-12-23T02:57:32Z,new_pools,,False
+2GHgqcrUn1mQpNwa4V2RcqmmfrgC5nHUuDndqKNZpump,GOOPER,,,pump-fun,2026-12-23T02:56:15Z,2026-12-23T02:57:32Z,new_pools,,False
+3FTFxMKtVFAxRGDAJdHev8wJ9WP7YAYocsHsLE91pump,MARKET,,,pump-fun,2026-12-23T02:56:12Z,2026-12-23T02:57:32Z,new_pools,,False
+2tLDCZA62GFPV5x4NNR2uv22UwFP7oEajGoko3tSNfSy,BRLF,,,pump-fun,2026-12-23T02:56:09Z,2026-12-23T02:57:32Z,new_pools,,False
+E4LiTD3zRnaKfarZyz1UMFLgsoLqCx4Ao6at553Ppump,Temimah,,,pump-fun,2026-12-23T02:56:07Z,2026-12-23T02:57:32Z,new_pools,,False
+8eVC519fH7ZriNsTTFdBgELbDrmdENFg3GB6qjXytMkj,TEDDY,,,pump-fun,2026-12-23T02:56:02Z,2026-12-23T02:57:32Z,new_pools,,False
+GHmNHJwAFB7a3oEp4JQH1rRBHXAKEqWmTU1hAULvuEoj,AIAGENT,,,pump-fun,2026-12-23T02:56:00Z,2026-12-23T02:57:32Z,new_pools,,False
+C9x5eJhtvSh4LUCXyqnjSNAuVFjZN2naEWotzaHPD6aZ,CATV,,,pump-fun,2026-12-23T02:55:55Z,2026-12-23T02:57:32Z,new_pools,,False
+Dr6j2rv561txXuK6HNpDBCiaGgDS5gqbSqz2yiQiPDAp,VEXUTH,,,pump-fun,2026-12-23T02:55:54Z,2026-12-23T02:57:32Z,new_pools,,False
+Ec1PLbR7SfybvUzN4CYxyVJoqSoxbCcUW3iif1Nopump,$CIUCIU,,,pump-fun,2026-12-23T02:55:53Z,2026-12-23T02:57:32Z,new_pools,,False
+Ambg1vrbozfto4See8UjLY4obrXiC7JnWX2e6DsdFisL,TAKE,,,pump-fun,2026-12-23T02:55:48Z,2026-12-23T02:57:32Z,new_pools,,False
+8zHBNHrNdvVpfi1PbWqd2QczLj9LzUoXEixDNzRdpump,SOOTS,,,pump-fun,2026-12-23T02:55:47Z,2026-12-23T02:57:32Z,new_pools,,False
+7dzcHRGrnCBbYgmhaHiweUWkpbsg9h8pgZrzbzB7pump,MT$,,,pump-fun,2026-12-23T02:55:47Z,2026-12-23T02:57:32Z,new_pools,,False
+AQnYaz9WEyhowRqbsGBb7EYSs1WQGEig8PDkXhuqpump,SI18,,,pump-fun,2026-12-23T02:55:41Z,2026-12-23T02:57:32Z,new_pools,,False
+DDya5disb6EicWxCTD7JNkow88zZw3edu5CY5r7Ppump,FBL,,,pump-fun,2026-12-23T02:55:37Z,2026-12-23T02:57:32Z,new_pools,,False
+68rPYnCzKkgpSz8x8YpyMiWsc9JFC34ntF4go2iNWaxw,$SELE,,,pump-fun,2026-12-23T02:55:37Z,2026-12-23T02:57:32Z,new_pools,,False
+8mMWDzSqqfDHtS5ytzUoK5mUkUq6bm5nEtT9GR1Fpump,LMAO,,,pump-fun,2026-12-23T02:55:36Z,2026-12-23T02:57:32Z,new_pools,,False
+9M7MogssseRXkXK8eAP8CAoXEWDVMDoK9uShaTeeo6FE,Kickcoin,,,pump-fun,2026-12-23T02:55:35Z,2026-12-23T02:57:32Z,new_pools,,False
+8MpUcUcdmT57Z4SDK6LNpqRKd1YpuR7S3FazTrF1pump,DERP,,,pump-fun,2026-12-23T02:55:34Z,2026-12-23T02:57:32Z,new_pools,,False
+tRoJxPPYt7q1G2ryirnXBTvsgGzQ2tRf5zWD6APpump,CHIMP,,,pump-fun,2026-12-23T02:55:33Z,2026-12-23T02:57:32Z,new_pools,,False
+2Exqtj61BAurPGSsibrhdxJe7VyjtZp3Yq4TLGyBCZxG,RATTLESNAK,,,pump-fun,2026-12-23T02:55:32Z,2026-12-23T02:57:32Z,new_pools,,False
+GK1C9YhB4GJrH7kAuzF97d7tS53DhR4hRSPxd69LwHTj,AGENTZZ,,,pump-fun,2026-12-23T02:55:28Z,2026-12-23T02:57:32Z,new_pools,,False
+E1yDKMCZE1RQajRekhW7BenbzjhtMHpu49ABUJ6dpump,OTTER,,,pump-fun,2026-12-23T02:55:26Z,2026-12-23T02:57:32Z,new_pools,,False
+3aaPmS8iyAYbjD1S7QbGJ9hKaaa2hWkzX1qXfT3hpump,FLY,,,pump-fun,2026-12-23T02:55:25Z,2026-12-23T02:57:32Z,new_pools,,False
+GKW2PjhUPuRE1gG6gc1Q9g9kgh9FwEAbyjZKk6Wypump,QRL,,,pump-fun,2026-12-23T02:55:22Z,2026-12-23T02:57:32Z,new_pools,,False
+7oUSpMSwEtiaG5r1RgzKehwKVSBBaz1pw83MBi6Mpump,MGOAT,,,pump-fun,2026-12-23T02:55:21Z,2026-12-23T02:57:32Z,new_pools,,False
+4qJjodYAB7sfctXraoiet6DBHAfVhGJsWMoxi1LLpump,MT$,,,pump-fun,2026-12-23T02:55:19Z,2026-12-23T02:57:32Z,new_pools,,False
+iV4wqDAPdFDnM1Qcracz5FmiddmkoPyjR4fhPtnpump,QRL,,,pump-fun,2026-12-23T02:56:21Z,2026-12-23T02:57:32Z,new_pools,,False
+XubxNxnsS2oFDNSLeiCN4cQ53NHAx6jg98hSPBNzNVL,SUIT,,,pump-fun,2026-12-23T02:56:21Z,2026-12-23T02:57:32Z,new_pools,,False
+67MsskvV5aCVA1JBLu3r6Dgkqh9Kj2Lgb3tmqWHkpump,MARKET,,,pump-fun,2026-12-23T02:56:12Z,2026-12-23T02:57:32Z,new_pools,,False
+7F4tdrCxeYTFT1mABj81L9B7s563rNYiMWNRjcpkpump,FINALSTREC,,,pump-fun,2026-12-23T02:55:18Z,2026-12-23T02:57:32Z,new_pools,,False
+659rnzD5PVMW442p9JJE3KispjWoeaBaz1u1jjuGpump,$AURA,,,pump-fun,2026-12-23T02:55:16Z,2026-12-23T02:57:32Z,new_pools,,False
+3Y5zguKMBPk9Ua7tctw3ThJJtyJCLZMv2sLtrrm7pump,XMASDOG,,,pump-fun,2026-12-23T02:55:15Z,2026-12-23T02:57:32Z,new_pools,,False
+RA4dHBfFZpVb8tgp4eTwx3ooeSK77y5M5GHqNpgN6Jw,zep34,,,pump-fun,2026-12-23T02:55:14Z,2026-12-23T02:57:32Z,new_pools,,False
+Gvbt5p31Cw2Dz9heFScccDfQkg2GsYSofPV4cZUYpump,COOLNUT,,,pump-fun,2026-12-23T02:55:13Z,2026-12-23T02:57:32Z,new_pools,,False
+2gHNFxuW3jWi682hFG441YxPpd8JXpXfnLbF5yhdc3wV,monke,,,pump-fun,2026-12-23T02:55:13Z,2026-12-23T02:57:32Z,new_pools,,False
+2jJE1ec3KUNn6ypH8idnRKtP8HKm9nui4S5pWzVkpump,beer,,,pump-fun,2026-12-23T02:55:10Z,2026-12-23T02:57:32Z,new_pools,,False
+BJ5U5DYGdBTjU5U5g2on2ZoGmrq1hEv2mrBipZ7jpump,CSH,,,pump-fun,2026-12-23T02:55:08Z,2026-12-23T02:57:32Z,new_pools,,False
+Co97GzTVbiK5yHE2z8BRouaX2oaUjyMRaX1kWC7Vpump,READREAD,,,pump-fun,2026-12-23T02:55:07Z,2026-12-23T02:57:32Z,new_pools,,False
+7866ExpMjNXWGmkX3juHucgLxX7KpQaMdMcxXJtFpump,$CIUCIU,,,pump-fun,2026-12-23T02:55:07Z,2026-12-23T02:57:32Z,new_pools,,False
+6MrGThN6xBveroCR4qv7bDjH3wZwuZTAjxYm18AZpump,Temimah,,,pump-fun,2026-12-23T02:55:05Z,2026-12-23T02:57:32Z,new_pools,,False
+GApbMRRRj9wmpcL1m3YJmDGc9528ew63bjut13E7pump,diod51,,,pump-fun,2026-12-23T02:55:04Z,2026-12-23T02:57:32Z,new_pools,,False
+DZCfsZuf1AY155HK6PuhUVpxWpAY3oVV8C7KGKP3pump,LMAO,,,pump-fun,2026-12-23T02:55:04Z,2026-12-23T02:57:32Z,new_pools,,False
+6keJmvHp55kfDAe3finAKp6unjm7mGFFdr3pAk13U1VC,MORANAX,,,pump-fun,2026-12-23T02:55:02Z,2026-12-23T02:57:32Z,new_pools,,False
+E9VkbEcUAX6TnubUtiDHMyHBT8acvXjtKWTBQ3Kwpump,READREAD,,,pump-fun,2026-12-23T02:55:00Z,2026-12-23T02:57:32Z,new_pools,,False
+6KHcnkU3hthr89PRUU82JhQTR8jWC5jV8A5EZW3PEk4n,SNAKE,,,pump-fun,2026-12-23T02:54:55Z,2026-12-23T02:57:32Z,new_pools,,False
+82owxPACZsNDn8gDfytbjekpJpB8RAbmRGgCoZYpump,ALPACA,,,pump-fun,2026-12-23T02:54:53Z,2026-12-23T02:57:32Z,new_pools,,False
+zJ2tMJt4Sqn3Po1QaRiqjmywRGHsho2KxAejrxPpump,USMS,,,pump-fun,2026-12-23T02:54:52Z,2026-12-23T02:57:32Z,new_pools,,False
+EkdSicJoqx9nUmynmdgZqJwEqPei254HHqiWDmXbpump,Cheese,,,pump-fun,2026-12-23T02:54:50Z,2026-12-23T02:57:32Z,new_pools,,False
+FACntYMMu8MJyRt3ZMV46S1BU2D7JhLXC6ZByirFJMEc,tbr,,,pump-fun,2026-12-23T02:54:48Z,2026-12-23T02:57:32Z,new_pools,,False
+8Ae98StQitkoqk265FiL1rekpNWvkyoPX7ffEMvGQA7K,TIGER,,,pump-fun,2026-12-23T02:54:47Z,2026-12-23T02:57:32Z,new_pools,,False
+HtD6Z6CRq57PBBwFy2Lqz8Ha1mfEP4VcQQaNphAUpump,jesusscam,,,pump-fun,2026-12-23T02:54:47Z,2026-12-23T02:57:32Z,new_pools,,False
+AQcwwrYKC5RjJBNjdASA5hw1mQqMUSXuPk6zJLynpump,$CIUCIU,,,pump-fun,2026-12-23T02:54:44Z,2026-12-23T02:57:32Z,new_pools,,False
+H7hEp3D9hMnzyZVJUcWR68Cg2PkZE32nwyT4XPSTMkcS,BTC48K,,,pump-fun,2026-12-23T02:54:41Z,2026-12-23T02:57:32Z,new_pools,,False
+CK1qWfbwhAzn5UxKUtjXC3ALVkT9vmJncercKFs4pump,cap,,,pump-fun,2026-12-23T02:54:40Z,2026-12-23T02:57:32Z,new_pools,,False
+4xCSuBDtWzDs7DNyFTFPsfrMS5wrDRAvR98nfbJFpump,beer,,,pump-fun,2026-12-23T02:54:39Z,2026-12-23T02:57:32Z,new_pools,,False
+8X1rwDJReQsX3vo4SHhYDiiBZcoQyimtekEePF2qpump,SI18,,,pump-fun,2026-12-23T02:54:15Z,2026-12-23T02:57:32Z,new_pools,,False
+2jPT7Bd5wELHg9nKjY14ps1GXA75CwcoVAdu6nV4pump,infected,,,pump-fun,2026-12-23T02:54:14Z,2026-12-23T02:57:32Z,new_pools,,False
+Ds3aBXKzCYTebQcnQhAMkZrXG6NH6j1TX8ZJERRTpump,infected,,,pump-fun,2026-12-23T02:54:12Z,2026-12-23T02:57:32Z,new_pools,,False
+CGPb9NUGwgzXo1C33CHu3bkNbpYcNMZcMojnJZqfCyAW,HARPY,,,pump-fun,2026-12-23T02:54:12Z,2026-12-23T02:57:32Z,new_pools,,False
+45subtfUzZ1EqCARKagXYMi4uHKYbJLn8w7eQjW8Da8k,CROCODILE,,,pump-fun,2026-12-23T02:54:11Z,2026-12-23T02:57:32Z,new_pools,,False
+GvTBvCtZ7PQuNHhL7eahRhu8sT7eKpz8hctrg318pump,infected,,,pump-fun,2026-12-23T02:54:11Z,2026-12-23T02:57:32Z,new_pools,,False
+GeJ6jMUzTXw8KAXP1XWmtYu1iSxGK7QyTeUfvrv6pump,READREAD,,,pump-fun,2026-12-23T02:54:10Z,2026-12-23T02:57:32Z,new_pools,,False
+6h7DtkdD9BYQw5jEhp9f8aQ1RGsHoEcKANWEPuwqVZbE,‮EEFFOC,,,bags-fm,2026-12-23T02:54:10Z,2026-12-23T02:57:32Z,new_pools,,False
+EhsGd3PAbg8HvqCAwJyBMm1heGyGHMou5TtTc3tWpump,CHIMP,,,pump-fun,2026-12-23T02:54:05Z,2026-12-23T02:57:32Z,new_pools,,False
+6SNcV473NvGCCBSNVVYveHUKdMdoZGZxTA1B8332pump,monke,,,pump-fun,2026-12-23T02:54:04Z,2026-12-23T02:57:32Z,new_pools,,False
+BiW6Lqby2T9bECs4Huaa2ucUikY15XjwsMQHzqWaVvK1,ZEC,,,raydium-launchlab,2026-12-23T02:54:02Z,2026-12-23T02:57:32Z,new_pools,,False
+BMVaVHughULE3Z8DFRSWH4A2Vwc9ss8bk3nAFPFqpump,$GOAT,,,pump-fun,2026-12-23T02:54:01Z,2026-12-23T02:57:32Z,new_pools,,False
+43K8QKEfwny4wSFtBk31PUYoEvvEEnd1tnLdncitpump,afrocat,,,pump-fun,2026-12-23T02:53:59Z,2026-12-23T02:57:32Z,new_pools,,False
+3duKZZdWwVufbErEnBFSeMjKdYiWDA2D5jfXGJczby6b,Wfflghst,,,pump-fun,2026-12-23T02:53:59Z,2026-12-23T02:57:32Z,new_pools,,False
+68kwEqcA3W6yFgAGEvX7n5xMKvfHL1TEVCZLjsobpump,INUX,,,pump-fun,2026-12-23T02:53:58Z,2026-12-23T02:57:32Z,new_pools,,False
+7zxgbQBjRssyaixJRoHEHciow5TTaZqQBDuzEDKjpump,monke,,,pump-fun,2026-12-23T02:53:53Z,2026-12-23T02:57:32Z,new_pools,,False
+zRpMnJSZaeHkwGtzm7HDKgfzrBayMxxpGwGXWpPpump,VibePad,,,pump-fun,2026-12-23T02:53:49Z,2026-12-23T02:57:32Z,new_pools,,False
+6uKh783sKPV5VeEYReQ29sSypUjroGzJMDYzThHtUUjQ,pulsar,,,pump-fun,2026-12-23T02:53:45Z,2026-12-23T02:57:32Z,new_pools,,False
+233Wfo15Q71Ya3NFHhphsz3CJ7gfM2jYUTqWJZxNpump,UNKNOWNINU,,,pump-fun,2026-12-23T02:53:44Z,2026-12-23T02:57:32Z,new_pools,,False
+2d3nkYLjBWfn7VRgjZasX2MGwm7CPkr8mAW1hLyLpump,QRL,,,pump-fun,2026-12-23T02:53:41Z,2026-12-23T02:57:32Z,new_pools,,False
+CDueEuV5Ep4TwqKUcfPBQSUCBw99gzbRB4oP8WSapump,WEIRDCAT,,,pump-fun,2026-12-23T02:53:39Z,2026-12-23T02:57:32Z,new_pools,,False
+94vpo4jJ6rUBu5Qy4P8k3391eLvo4FQ4YDaMosniS1Uj,WHALE,,,pump-fun,2026-12-23T02:53:35Z,2026-12-23T02:57:32Z,new_pools,,False
+EtRJAjyo3DX6pvZTHCyQLBv573EzYcHsQ9783u2pump,infected,,,pump-fun,2026-12-23T02:53:34Z,2026-12-23T02:57:32Z,new_pools,,False
+4Ro42eihNia9Wq3Q1cn4QLiiFM3Huv3za9pJdYr9MKzh,RKRNK,,,pump-fun,2026-12-23T02:53:33Z,2026-12-23T02:57:32Z,new_pools,,False
+5Katc7WvnXBajeSXvMor1RxYsDkfpN1ZhJT1xQrLpump,pruple,,,pump-fun,2026-12-23T02:53:32Z,2026-12-23T02:57:32Z,new_pools,,False
+EiNQGxshjidTYRmXQrUYk8S5E5vMXumcaK8MSjNxqNej,CSM,CashmereLabs,CjuXDij54ZvBn8kDjRGSrHG5Agusf2HRSu3iWj4Sit7n,pumpswap,2026-12-22T12:33:12Z,2026-12-23T02:57:32Z,top_volume,0.37,False
+CQmmx9Mk8DKkmTDzSbFTGxDyQxp1rgAwMtpYWeqS7ocf,J*B,J*B,H9gXWh8uYLt2YGVLttznn21KVYoz9qacujEuMB7RhPVh,pumpswap,2026-12-22T03:46:11Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+F2XVmVrn4xy4vTemvzVjzLxG2EJWjVfrCQRbf9WfEqRj,QUANTAPAWS,Quanta Paws,5pA7UTvKuGuryzyDRn6xtXPHnffq183FhWHRcPmgPmcM,pumpswap,2026-12-22T23:24:08Z,2026-12-23T02:57:32Z,top_volume,180115.0,True
+CpaAcEsGx2crfLE6W8Pk65EqmATXkDeLJXTfe4Qkpump,USQR,United States Quantum Reserve,CF2jgBrtDu8FP73d3edaNVYUqAEci9md3Cc4XpNmbbXT,pumpswap,2026-12-22T14:19:19Z,2026-12-23T02:57:32Z,top_volume,1141640.0,True
+47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump,USFF,United States Federal Fund,5PmBVYvNWeLwChQDprwf3H3CtHQpT9bbjXcAVAemTToY,pumpswap,2026-12-22T14:27:19Z,2026-12-23T02:57:32Z,top_volume,1008460.0,True
+Aukix2xAb2VdmzyZBqTKNyroaW3Ayiw1dF5LsSUmiLFG,QPAWS,QuantaPaws,6m89MNSHPbdZJLnmPtiz2nH2SVEGY7oJPSBWK8YYYMAS,pumpswap,2026-12-22T13:26:42Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+FDfHZ43V2wsV2KKuxKw699zW7aqZsjGqXMJfuf6AupyT,BUNK,Bunkercoin,758FjyWYYyZ3qfSxDuEZ9RFZJCC5haUgEM6qHy51AQem,pumpswap,2026-12-22T13:14:28Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+5KThh4Q5XXnMYNddYiw2YwZ6CsPY9Zppz1QYuTx4zVs1,JENTRI,jentriHL,4B8EgsAgkTtZM5BzhTaDY3LTfpSgu7EBryRHLivM9tUd,pumpswap,2026-12-22T11:10:30Z,2026-12-23T02:57:32Z,top_volume,0.02,False
+2B8vrN3EEdXNFmsvo4eFs3PkrvsbijFhp67GeQoTCME4,ZELDA,The Legend of Zelda,58BBVi13DFozrrV1niYVEdUdGRLukrUiJ6gRaNr7Zka4,pumpswap,2026-12-22T22:20:47Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+SetLdZ5AP2ousdhMabCogrJT1FnffReAJEn5J8ckhLi,USFF,United States Federal Fund,5oG6d4T9GHCUjjPchU9MbhAc69nGabR6v9G9zbSxqa7e,pumpswap,2026-12-22T06:13:22Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+76Qr3ApvQR3EzF38RCtaDCH5DkC8YfBKVgtJ9w7CH6KZ,美绵绵,美绵绵,CHBUWRBTjzZNg72zBtg65XZQPapMstWN9xk6WZk9SqM9,pumpswap,2026-12-22T09:18:18Z,2026-12-23T02:57:32Z,top_volume,0.02,False
+BqbFZv2r4fxgFZCkPH4FsnwBTGjfqzQ7rdpEk24PUQC,Grinch,The Last Polar Bear,GUMenEGs6WqE8BpFLq3zZMSzQyFvNfXTrodmFSvZkdvu,pumpswap,2026-12-22T14:10:42Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+Eb18JW59SZRRuK95thXNG8jTuunyQBG62JddRa9amAnv,Opus 5.6,Claude Opus 5.6,C3zrRMipKMuSeZs61vZcoB98hki1vWohogEWwk2wa4J8,pumpswap,2026-12-22T04:50:45Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+ZpcocJwKqmiVcFrb6haNbS3dKL8cLCc5mp6vJ6jRAho,CALLINU,CALLINU,BxjUqPZQXaUW9yVmBKUZvmG3dHBuiFGNVzT8HwGF6GKV,meteora-damm-v2,2026-12-22T11:19:39Z,2026-12-23T02:57:32Z,top_volume,12.95,False
+22R9UnN52mTUYYFwva2PLNyL5KtT1neu8UXk1BqBC57Y,SpaceX,Elon Musk / SpaceX,8xV689bRtBs8haR3BxTmj6Qd733zhJVYu3R2ZseQjkfp,pumpswap,2026-12-22T02:06:02Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+HwMPfnXPXGzHc1hNz1CpV9TdGD3YgseamXUVznmHhmV8,美绵绵,美绵绵,8sCrrMX2jf1DHsvPqUfBQaKY3UsJ74sNmqHH1XJ4aZxk,pumpswap,2026-12-22T14:25:07Z,2026-12-23T02:57:32Z,top_volume,0.0,False
+8Mv88P4hFqNdibLws1RAEV9tYL3T21XCrkzujKpRJ6D,SYRUP,Syrup,GgTg2jZEtGCRtkaExdogrsaEU8GtfYBwQpLycHKhzk4E,pumpswap,2026-12-23T01:14:27Z,2026-12-23T02:57:32Z,top_volume,0.0,False
