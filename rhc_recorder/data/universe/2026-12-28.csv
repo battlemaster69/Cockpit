@@ -1,0 +1,38 @@
+token_address,symbol,name,pair_address,dex,pool_created_utc,first_seen_utc,found_by,liquidity_at_discovery,tracked
+0x467117f8ea447b2600fbeb3523c4b57c3511a51c,GOLDRUSH,Goldrush,0xba7a4205b69eb1e3d8d2b781933a56e14355ff8ef2bce4854f0209aa23c6166a,uniswap-v4-robinhood,2026-12-28T00:35:28Z,2026-12-28T00:37:34Z,new_pools,59852.0,True
+0x889ef36dbf7d2e4c251b454fd3fafe4e1e8fd9a0,ELM,Evil Language Model,0x3eebb2ef54cc5bd036aa0bf89406da572b7fbf7d,uniswap-v3-robinhood,2026-12-28T00:34:27Z,2026-12-28T00:37:34Z,new_pools,26430.2,True
+0x35111ae47993c594aaa0f5c2b9cd9e4b4277a495,PEPE,Pepe++,0x979d302e29dd62733eba97ba4bbbcb2e2540cd3f,uniswap-v2-robinhood,2026-12-28T00:34:12Z,2026-12-28T00:37:34Z,new_pools,97767.6,True
+0x0977fc38207dccdc89ecaa44a4e49aa5bc178f66,Hedwig,Baby Hedwig,0x7491995621dda645425474682bd5da20797889be,uniswap-v3-robinhood,2026-12-28T00:32:35Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xa51e8cb3b10d0d1cf52ea420c23290be5a0db589,ELM,Evil Language Model,0x7eb8c8b21f8bf8c21a1929fdb340a01999767188,uniswap-v3-robinhood,2026-12-28T00:32:35Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xdf8490547c57f8d57d148d8aca46f1343b9be0a5,ELM,Evil Language Model,0xdf99eda0b914e6c71b7e986a07505f6c098b562d,uniswap-v3-robinhood,2026-12-28T00:30:56Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x9b16b751b59a97720afc50d6fd57987a828c63ce,ELM,Evil Language Model,0xadf9a8f41addbdcceb9ea53bb6db1e9ce531967e,uniswap-v3-robinhood,2026-12-28T00:29:35Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x90ae745fcec2b71c1f100f9ccf8b41128da43e62,PEPE,Pepe++,0x3aa5cd174a1e7da904d5580ac48824db88732f30,uniswap-v2-robinhood,2026-12-28T00:27:48Z,2026-12-28T00:37:34Z,new_pools,0.01,False
+0x367f2e1a0c8d9710ec7359962e65a314cc09cda2,ELM,Evil Language Model,0x38c96c9d4dd08adfad85c3a1736651a6cd253e21,uniswap-v3-robinhood,2026-12-28T00:27:10Z,2026-12-28T00:37:34Z,new_pools,0.09,False
+0x2771a2a2820d0ad79f49869c3265fd14f39847c3,TEXMON,Texmon,0xcd074a9ff56deb2bc93c232b5bf5bc3ba876f712a9f396640556e036268b9cf7,pons-v3,2026-12-28T00:27:07Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x92b6decad0486740599ded3bd5756b0808b40293,ELM,Evil Language Model,0xef962460ecc035dafd571da44c7fd947246d5df7,uniswap-v3-robinhood,2026-12-28T00:23:34Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x801ea3b6f3dc8d309232c4c8ae1aaee4f5569733,ELM,Evil Language Model,0xdc2095b172bdf6140c2a2e162365906633e432b7,uniswap-v3-robinhood,2026-12-28T00:22:58Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x72be1277e198d0c476869253cb4e62807e14533c,RAETO,Raeto,0xdb36324392b4a3f4261230e21f9f3f04e627074e8866ec9b69ee1d00af96d60a,uniswap-v4-robinhood,2026-10-12T14:39:55Z,2026-12-28T00:37:34Z,new_pools,68740.0,False
+0x57e7974ee950428400cace7449a3e303b713549e,ELM,Evil Language Model,0x37227219ed73987a0c1f999e543ef9dd8d0de5fe,uniswap-v3-robinhood,2026-12-28T00:21:45Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x9709c62144ab1d441d9897989fe91edeca3afba8,SLOPER,SLOPER,0x8c9582308d8772df4a9107e4e2a156a6d565aa31e24ee5c4fa0fa1c847278cd1,pons-v3,2026-12-28T00:20:02Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x7118b88dec3198aff990f4a35a3c79b970d542a7,ELM,Evil Language Model,0x350b037f41aa34524ddb9c77e43b2f603363d42b,uniswap-v3-robinhood,2026-12-28T00:19:50Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x7dbf0fd07737acc04227f52423b0aacbe4dde03a,Hedwig,Baby Hedwig,0xe35fb66caae7b9ffcd90e74766c14da8a573e5f3,uniswap-v3-robinhood,2026-12-28T00:19:49Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xb1a1a5590fd34ab0e4ab9d1c0cff916689980500,ELM,Evil Language Model,0x1e2459705c5b1826e467543b7ae6d9b579ee3c4a,uniswap-v3-robinhood,2026-12-28T00:17:40Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xaa1b931c0900f5f6ad639322aea28a32bf8c9aaa,ELM,Evil Language Model,0xe31170f5631d0d3c8846785c086abad6fc709dc0,uniswap-v3-robinhood,2026-12-28T00:16:18Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x6603b2704757be1751f7d32a62f8a353e2a315cb,ELM,Evil Language Model,0x219d2aa4142f628d0dd16a0c3a9aa2177da081dd,uniswap-v3-robinhood,2026-12-28T00:14:41Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x03801a3ffbee96149c3c44304723b78b675cd85b,ELM,Evil Language Model,0x28a32098d781344018428f6a10a30c3408511a88,uniswap-v3-robinhood,2026-12-28T00:11:07Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x5431ec89f1cf970bde31d36b9c4f13cedf4b8816,ELM,Evil Language Model,0x5b4d0067e67eeba4140258029be215f5fbe0dbd1,uniswap-v3-robinhood,2026-12-28T00:09:42Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xa3d05f233eadc5450f79f216e7063170f2523489,ELM,Evil Language Model,0x9363b71c7ccea51db47ed91351e6a8f26aff3bf5,uniswap-v3-robinhood,2026-12-28T00:08:21Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xee08e89db2ce2dad50950651ecec68345f44e673,ELM,Evil Language Model,0xbf51cc94e77f5b562fd82f9e531b9d2f9b6439e4,uniswap-v3-robinhood,2026-12-28T00:06:44Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xd01735f93ea890caa554f72901126792f10beeca,ELM,Evil Language Model,0x8c9048296f029b1a68436194b77d7f04d4c20d85,uniswap-v3-robinhood,2026-12-28T00:04:33Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x0ac02e2cd981ebf1ab8430c9c224d9add1150913,ELM,Evil Language Model,0x260a4a14df53f98a34cfd3bf104a50872bf4d29b,uniswap-v3-robinhood,2026-12-28T00:03:22Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xabf69726c588a2a829b5e69d1d20455ecd01cfb5,PYTHIA,Pythia,0x3370c46cdf763315203398775255d8539589c1f7f38509896dc24f250b76d5a1,uniswap-v4-robinhood,2026-12-28T00:03:07Z,2026-12-28T00:37:34Z,new_pools,52741.8,True
+0x23a7295986b8971c159378d885f05e1964920d3e,ELM,Evil Language Model,0xfaf4a9539570c21feaee4c42f1c1d609e7b6779c,uniswap-v3-robinhood,2026-12-28T00:02:02Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x13c8a66aa89a398876b58f51d5f753d99322d217,PYTHIA,Pythia,0xe656eee4a5de3d5b83135e633fdfd635f31358d611315284efdd269ad7cfceb3,uniswap-v4-robinhood,2026-12-28T00:01:30Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x0fcb9c9cb887c68ecb8141734d54cf25decdcf11,ELM,Evil Language Model,0x5126047844ff6eece99129f0baf044aca1d37be3,uniswap-v3-robinhood,2026-12-27T23:59:51Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xa0e6768f76ebde1111463a89b6f9e6bbc0e38f07,ELM,Evil Language Model,0x1061b82f4b5fa0a9043c77947307ce50c766c4ca,uniswap-v3-robinhood,2026-12-27T23:58:30Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xd6e95f90a57b932da23938dad7218ef2f0d1c2f7,ELM,Evil Language Model,0x9daf53b4410ed6a058c71b16677d795eedb70fbe,uniswap-v3-robinhood,2026-12-27T23:57:12Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0xaba70f97188793feaf703020342616154287c2ac,ELM,Evil Language Model,0x26ae3394f28b5923384690e08e09e715bb13be1e,uniswap-v3-robinhood,2026-12-27T23:55:06Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x04e97f0e95cf85448c38a6e1def212ea3d1abe23,ELM,Evil Language Model,0x31b5312f5429ba8776e4089bee9e961b9fafbe8f,uniswap-v3-robinhood,2026-12-27T23:53:43Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x182d56123c4cea54bbdd7cbd6adb4078ba21e281,ELM,Evil Language Model,0x21978bb97820907531f8eb119aed278d7c0f322f,uniswap-v3-robinhood,2026-12-27T23:52:42Z,2026-12-28T00:37:34Z,new_pools,0.0,False
+0x6c045dd90a2081a7054cc83b45cd7cac55e05e85,PEPE,Pepe++,0x1b76954df995bb7cb47ac284c0462c4271660156,uniswap-v2-robinhood,2026-12-27T23:49:52Z,2026-12-28T00:37:34Z,new_pools,0.01,False
+0x75b005d9964759f1dd7c4eb688cab59c256c566e,RUSHPAD,Rushpad,0x3af1893b1e60d2450fa44e3d0854c1c330bc8517c628b796042d1e733f6f7462,uniswap-v4-robinhood,2026-12-27T23:44:07Z,2026-12-28T00:37:34Z,new_pools,0.0,False
