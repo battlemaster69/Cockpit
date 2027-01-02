@@ -429,3 +429,14 @@ token_address,symbol,name,pair_address,dex,pool_created_utc,first_seen_utc,found
 0x0abed531bccb2ce7b0a33d7fa16081ac6db16fd9,Grok5,Chunky Bot,0x8f675bed6e44c97a54894626a345b29986ed5987,uniswap-v3-robinhood,2027-01-02T09:42:24Z,2027-01-02T10:11:06Z,new_pools,0.0,False
 0x432ad2fb189ebe2cf4207fd93e6d9887e1a47777,SliTaz,SliTaz,0x5f5a714fd9f26ef1989103f9bcd02771ad5277704678e22b14204cf2f9af76c4,uniswap-v4-robinhood,2027-01-02T09:38:31Z,2027-01-02T10:11:06Z,new_pools,0.0,False
 0xfcfbd536b4f6343ac2deca2a1849ea23a22d698f,Ban,Comedian,0xbf0f65e0d4559ed8eeb2cf4487c5d0faa8769777b09d22da799d33eb9bff395e,uniswap-v4-robinhood,2027-01-02T09:38:18Z,2027-01-02T10:11:06Z,new_pools,0.0,False
+0x9a06f5f5ff68b5098ffc2059e27d8549dff24b41,Grok5,Chunky Bot,0xefa11379cef92e0856f37982580b3f407e0b90ad,uniswap-v3-robinhood,2027-01-02T10:35:10Z,2027-01-02T10:37:22Z,new_pools,13271.0,True
+0xc88d046b4c26b2c7c9918cc78a67a7b6dcfd0087,pumpwalk,try Pump Walk,0x9af1ebe434ff748608b6b8f2e0a057710446fe81b35a717c0379bf610bd5e445,uniswap-v4-robinhood,2027-01-02T10:32:39Z,2027-01-02T10:37:22Z,new_pools,936.08,False
+0x5c9794f12e4eda3e3decc9b6690749bb8da1351f,Grok5,Chunky Bot,0x73f6de60639dbfe3b87ddca0a63dc463ee259fbf,uniswap-v3-robinhood,2027-01-02T10:32:03Z,2027-01-02T10:37:22Z,new_pools,0.0,False
+0x7608b7584cc36adb20b12df374aa42f4449a8c50,CIDE,CIDE Coin,0x2b64f0eb7498ffd9ce117eb1e62e23c7d2516849,uniswap-v2-robinhood,2027-01-02T10:30:56Z,2027-01-02T10:37:22Z,new_pools,94110.0,True
+0xabe91451f400768709c5c215bfd77f178ce27777,Greg,Greg👍,0xc44ac3f4a8fc25bf44d34acc3a54a6c130556b731ee4be26de6ca9ad2449ebe0,uniswap-v4-robinhood,2027-01-02T10:28:43Z,2027-01-02T10:37:22Z,new_pools,29834.7,True
+0xa4bf1a06112acaab67cd9b08b65dc1935ea50eb8,MONSTEAD,Monstead,0x0ee5d4f79bc2b1081eb5abb070b4197b498d81ff178c4b036ae2ae04d8a25bf5,uniswap-v4-robinhood,2027-01-02T10:28:21Z,2027-01-02T10:37:22Z,new_pools,22527.6,True
+0x5b52b3d8ef926993037890a3da7d41a1766425ed,CDRN,Clawde Drain,0xbcc9ba8a34f934447fde7b377fd946058ab7e6880cda21eb026279ca218daa9b,uniswap-v4-robinhood,2027-01-02T10:21:13Z,2027-01-02T10:37:22Z,new_pools,19470.5,True
+0xa67326760c6c62916574ab31b7868d180e987777,Greg,Greg👍,0xd4056a8b4ed65cc20921456385427ecca5801d0299696114138b3385c2b47bc0,uniswap-v4-robinhood,2027-01-02T10:18:25Z,2027-01-02T10:37:22Z,new_pools,0.0,False
+0x24f0b72d4f3de4e32d8c8dd4413e2651a9ae1547,MONSTEAD,Monstead,0xefdd3133543099539b626d25efbd116d7a625a6fe2541beefdc3486715295ee4,uniswap-v4-robinhood,2027-01-02T10:18:19Z,2027-01-02T10:37:22Z,new_pools,0.0,False
+0x0164354bcf560a48495405d76b5850d692e8fa37,MONSTEAD,Monstead,0xdbfe7c201f7dd8403444e9fe2a85fd7f65101c48ef9ce0a17543890e3f22791e,uniswap-v4-robinhood,2027-01-02T10:12:21Z,2027-01-02T10:37:22Z,new_pools,0.0,False
+0xc2afb5da13bcab6e00a20bbedf93da63add30087,FAUCAT,faucat,0x4a2ecfaa28f07c91edd9e36fc2eec045ae5263aa1e9189a3e22d7193ead3e462,uniswap-v4-robinhood,2027-01-02T10:11:20Z,2027-01-02T10:37:22Z,new_pools,0.0,False
